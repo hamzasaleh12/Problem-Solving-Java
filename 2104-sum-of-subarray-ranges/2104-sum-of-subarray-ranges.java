@@ -27,7 +27,7 @@ class Solution {
                 long count = (long) (mid - left) * (right - mid);
                 ans += count * nums[mid];
             }
-            if (i < n) stack.push(i);
+            stack.push(i);
         }
 
         return ans;
